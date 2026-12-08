@@ -1,0 +1,16 @@
+<div class="jogo-wrapper">
+  <button type="button" (click)="abrirConfirmacao()">Testar Confirm</button>
+
+  <div class="hud">
+    <p>Pontos: {{ score }} | Linhas: {{ lines }}</p>
+    <p *ngIf="gameOver">Fim de jogo!</p>
+    <button type="button" class="btn-reiniciar" (click)="restartGame()">Reiniciar</button>
+  </div>
+
+  <canvas #boardCanvas></canvas>
+
+  <aside class="recorde-canto">
+  <span>Recorde</span>
+  <strong>{{ bestScore }} pts</strong>
+</aside>
+</div>

@@ -1,0 +1,14 @@
+<div class="tetris-container">
+  <div class="hud">
+    <p><strong>Pontos:</strong> {{ score }}</p>
+    <p><strong>Linhas:</strong> {{ lines }}</p>
+    <p *ngIf="gameOver" class="game-over">Fim de jogo!</p>
+    <button type="button" (click)="restartGame()">Reiniciar</button>
+  </div>
+
+  <canvas #boardCanvas></canvas>
+
+  <p class="hint">
+    Setas esquerda/direita: mover · Seta cima: girar · Seta baixo: descer rápido · Espaço: queda direta
+  </p>
+</div>

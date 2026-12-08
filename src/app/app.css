@@ -1,0 +1,59 @@
+.jogo-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-family: sans-serif;
+}
+
+.hud {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud p {
+  margin: 0;
+}
+
+.btn-reiniciar {
+  cursor: pointer;
+}
+
+canvas {
+  display: block;
+  border: 2px solid #333;
+  border-radius: 6px;
+  background: #14141c;
+}
+
+.recorde-canto {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: rgba(20, 20, 28, 0.88);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-family: sans-serif;
+  z-index: 10;
+}
+
+.recorde-canto span {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.recorde-canto strong {
+  font-size: 1.1rem;
+  color: #32c682;
+}
+
